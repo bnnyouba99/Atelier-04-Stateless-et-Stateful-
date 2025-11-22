@@ -28,40 +28,40 @@ class _MyWidgetState extends State<MyWidget> {
               child: Text("Incrémenter"),
              ),
              Row(
-  mainAxisAlignment: MainAxisAlignment.center,
-  children: [
-    ElevatedButton(
-      onPressed: () {
-        setState(() {
-          compteur--;
-        });
-      },
-      child: Text("-"),
+             mainAxisAlignment: MainAxisAlignment.center,
+             children: [
+              IconButton(
+                onPressed: () {
+                  setState(() {
+                    compteur--;
+                  });
+                },
+                icon: Icon(Icons.remove),
+              ),
+              SizedBox(width: 10),
+              IconButton(
+                onPressed: () {
+                  setState(() {
+                    compteur = 0;
+                  });
+                },
+                icon: Icon(Icons.refresh),
+              ),
+              SizedBox(width: 10),
+              IconButton(
+                onPressed: () {
+                  setState(() {
+                   compteur++;
+                  });
+                },
+                icon: Icon(Icons.add),
+              ),
+            ],
+           ),
+          ],
+        ) ,
+      ),
     ),
-    SizedBox(width: 10),
-    ElevatedButton(
-      onPressed: () {
-        setState(() {
-          compteur = 0;
-        });
-      },
-      child: Text("Réinitialiser"),
-         ),
-    SizedBox(width: 10),
-    ElevatedButton(
-      onPressed: () {
-        setState(() {
-          compteur++;
-        });
-      },
-      child: Text("+"),
-    ),
-  ],
-),
-              ],
-            ) ,
-          ),
-        ),
-      );
-    }
-  }
+  );
+ }
+}
